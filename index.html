@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Quiz Platform</h1>
+
+        <div id="quiz">
+            <h2 id="question">Question</h2>
+            <div id="options"></div>
+            <button id="nextBtn">Next</button>
+        </div>
+
+        <div id="result" style="display:none;">
+            <h2>Quiz Completed!</h2>
+            <p id="score"></p>
+            <input id="playerName" placeholder="Enter your name">
+            <button onclick="saveScore()">Save Score</button>
+            <h3>Leaderboard</h3>
+            <ol id="leaderboard"></ol>
+            <button onclick="location.reload()">Play Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
