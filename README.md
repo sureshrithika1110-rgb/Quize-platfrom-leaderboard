@@ -1,30 +1,34 @@
-# Quiz Platform Leaderboard
+# Quiz Platform with Leaderboard
 
-## 📌 Project Overview
+## Project Description
+Quiz Platform with Leaderboard is a simple and interactive web application developed using HTML, CSS, and JavaScript. Users can answer multiple-choice questions, view their scores, and save their scores in a leaderboard.
 
-The Quiz Platform Leaderboard is a web-based application designed to provide an interactive quiz experience and display user scores through a leaderboard.
+## Features
+- Multiple-choice quiz questions
+- Interactive answer selection
+- Automatic score calculation
+- Instant answer feedback
+- Leaderboard to display top 10 scores
+- Save player name and score
+- Play Again option
+- Responsive user interface
 
-The platform helps users participate in quizzes, test their knowledge, and view their performance.
-
-## 🚀 Features
-
-- Interactive quiz platform
-- Multiple quiz questions
-- Score calculation
-- Leaderboard to display scores
-- User-friendly interface
-- Responsive web design
-
-## 🛠️ Technologies Used
-
-- HTML
-- CSS
+## Technologies Used
+- HTML5
+- CSS3
 - JavaScript
+- Browser Local Storage
 
-## 📂 Project Structure
+## How to Run the Project
+1. Download or clone this repository.
+2. Open the project folder.
+3. Open `index.html` in your browser.
+4. Start answering the quiz questions.
+5. Enter your name to save your score.
 
+## Project Structure
 ```text
-Quize-platfrom-leaderboard/
+quiz-platform-leaderboard/
 │
 ├── index.html
 ├── style.css
@@ -32,36 +36,14 @@ Quize-platfrom-leaderboard/
 └── README.md
 ```
 
-## 💻 How to Run the Project
+## Live Demo
+https://sureshrithika1110-rgb.github.io/quiz-platform-leaderboard/
 
-1. Clone this repository:
+## GitHub Repository
+https://github.com/sureshrithika1110-rgb/quiz-platform-leaderboard
 
-   `git clone https://github.com/sureshrithika1110-rgb/Quize-platfrom-leaderboard.git`
+## Author
+**Name:** Rithika
 
-2. Open the project folder.
-3. Open `index.html` in your web browser.
-4. Start using the quiz platform.
-
-## 🎯 Project Objective
-
-The main objective of this project is to develop an interactive quiz platform that allows users to answer questions, calculate scores, and view leaderboard results.
-
-## 📚 Learning Outcomes
-
-- Understanding HTML structure.
-- Styling web pages using CSS.
-- Implementing functionality using JavaScript.
-- Understanding DOM manipulation.
-- Developing interactive web applications.
-- Managing projects using GitHub.
-
-## 👩‍💻 Author
-
-**Rithika**
-
-B.E. Computer Science and Engineering   
-Panimalar Engineering College
-
-## 📌 Project Type
-
-Internship Project
+## Conclusion
+This project helps users test their basic web development knowledge through an interactive quiz. It also demonstrates the use of HTML, CSS, JavaScript, DOM manipulation, and Local Storage.
