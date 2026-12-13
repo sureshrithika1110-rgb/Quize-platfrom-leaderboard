@@ -44,6 +44,7 @@ https://github.com/sureshrithika1110-rgb/quiz-platform-leaderboard
 
 ## Author
 **Name:** Rithika
+ **InternID:** CSI754
 
 ## Conclusion
 This project helps users test their basic web development knowledge through an interactive quiz. It also demonstrates the use of HTML, CSS, JavaScript, DOM manipulation, and Local Storage.
